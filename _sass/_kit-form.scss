@@ -1,0 +1,37 @@
+// Dark mode for the Kit newsletter form (_includes/post_footer.html).
+//
+// Kit injects the form into the page with its colors as inline styles,
+// so these overrides need !important. They only apply in dark mode; in
+// light mode the form keeps the styling set in Kit's form editor. If Kit
+// changes its markup, the form simply falls back to its light styling.
+
+@media (prefers-color-scheme: dark) {
+  .formkit-form {
+    background-color: var(--color-surface) !important;
+    border-color: var(--color-border) !important;
+  }
+
+  .formkit-form .formkit-header {
+    color: var(--color-heading) !important;
+  }
+
+  .formkit-form .formkit-subheader,
+  .formkit-form .formkit-guarantee {
+    color: var(--color-muted) !important;
+  }
+
+  .formkit-form .formkit-input {
+    color: var(--color-text) !important;
+    background-color: var(--color-bg) !important;
+    border-color: var(--color-rule) !important;
+  }
+
+  .formkit-form .formkit-input::placeholder {
+    color: var(--color-muted) !important;
+  }
+
+  // The "Built with Kit" logo is a dark SVG; invert it to light.
+  .formkit-form .formkit-powered-by-convertkit {
+    filter: invert(1);
+  }
+}
