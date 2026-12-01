@@ -21,6 +21,14 @@
     {% else %}<link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">{% endif %}
     <link rel="alternate" type="application/rss+xml" title="RSS Feed for {{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl }}" />
 
+    <!-- Preload the fonts used above the fold so text renders in them
+         right away instead of flashing a fallback font first -->
+    <link rel="preload" href="/fonts/merriweather-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    {% if page.layout == 'post' or paginator %}<!-- italic: post dates -->
+    <link rel="preload" href="/fonts/merriweather-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+    {% endif %}
+    <link rel="preload" href="/fonts/lato-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ "/css/pixyll.css" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" type="text/css">
 
