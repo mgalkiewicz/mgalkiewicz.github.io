@@ -25,8 +25,8 @@ cookie banner, Google Analytics 4 (Google Ireland Limited, Ireland) sets
 cookies and records the pages you view, how long you stay, your approximate
 location, device and browser. Google may transfer this data to the USA.
 Google Analytics does not load until you accept. Legal basis: your consent
-(Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time via
-"Cookie settings" at the bottom of every page.
+(Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time:
+<button type="button" class="consent-reopen" data-consent="open">Change your choice</button>
 
 **Newsletter.** The sign-up form on posts is provided by Kit (Kit, Inc., USA)
 and loads from Kit's servers. If you subscribe, Kit stores your email address

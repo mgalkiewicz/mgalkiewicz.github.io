@@ -63,19 +63,19 @@
   border-color: var(--color-text);
 }
 
-// "Cookie settings" in the footer is a button (it opens the banner) styled
-// like the footer's other links.
-.footer-link-button {
+// "Change your choice" on the privacy page reopens the banner. It's a
+// button (it performs an action) styled like a text link.
+.consent-reopen {
   font: inherit;
-  color: inherit;
+  color: var(--color-link);
   background: none;
   border: 0;
   padding: 0;
   cursor: pointer;
+  text-decoration: underline;
 }
 
-.footer-link-button:hover,
-.footer-link-button:focus {
-  color: var(--color-text);
-  text-decoration: underline;
+.consent-reopen:hover,
+.consent-reopen:focus {
+  color: var(--color-link-hover);
 }
