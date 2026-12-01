@@ -1,0 +1,80 @@
+<!--
+  Analytics consent banner. Google Analytics loads only after the visitor
+  clicks Accept; the choice is kept in localStorage. The "Change your
+  choice" button on the privacy page reopens the banner so consent can be
+  withdrawn.
+  data-ga-id is set only in production builds, so `jekyll serve` never
+  loads GA.
+-->
+<div id="consent-banner" class="consent-banner" role="region" aria-label="Cookie consent" hidden
+     data-ga-id="{% if jekyll.environment == 'production' %}{{ site.google_analytics }}{% endif %}">
+  <p class="consent-text">
+    This site uses Google Analytics cookies to measure visits.
+    <a href="{{ "/privacy/" | prepend: site.baseurl }}">Learn more</a>
+  </p>
+  <div class="consent-actions">
+    <button type="button" class="consent-button" data-consent="accept">Accept</button>
+    <button type="button" class="consent-button" data-consent="decline">Decline</button>
+  </div>
+</div>
+<script>
+(function () {
+  var KEY = 'analytics-consent';
+  var banner = document.getElementById('consent-banner');
+  if (!banner) return;
+
+  function gaId() { return banner.getAttribute('data-ga-id'); }
+  function getChoice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function setChoice(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+
+  function loadAnalytics() {
+    var id = gaId();
+    if (!id || window.__analyticsLoaded) return;
+    window.__analyticsLoaded = true;
+    window['ga-disable-' + id] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', id);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+    document.head.appendChild(s);
+  }
+
+  // Withdrawing consent: stop GA on this page and delete its cookies.
+  function removeAnalytics() {
+    var id = gaId();
+    if (id) window['ga-disable-' + id] = true;
+    var host = location.hostname;
+    var domains = ['', host, '.' + host];
+    var parts = host.split('.');
+    if (parts.length > 2) domains.push('.' + parts.slice(-2).join('.'));
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (/^_ga/.test(name)) {
+        domains.forEach(function (d) {
+          document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+        });
+      }
+    });
+  }
+
+  function show() { banner.hidden = false; }
+  function hide() { banner.hidden = true; }
+
+  banner.querySelector('[data-consent="accept"]').addEventListener('click', function () {
+    setChoice('granted'); hide(); loadAnalytics();
+  });
+  banner.querySelector('[data-consent="decline"]').addEventListener('click', function () {
+    setChoice('denied'); hide(); removeAnalytics();
+  });
+  document.querySelectorAll('[data-consent="open"]').forEach(function (el) {
+    el.addEventListener('click', show);
+  });
+
+  var choice = getChoice();
+  if (choice === 'granted') loadAnalytics();
+  else if (choice !== 'denied') show();
+})();
+</script>
