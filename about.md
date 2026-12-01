@@ -22,6 +22,12 @@ tags: about
     margin-left: 30px;
   }
 
+  /* Inside the flex box this margin can't collapse with the heading's,
+     so it would add extra space before "My Work". */
+  .image-text-block .text p:last-child {
+    margin-bottom: 0;
+  }
+
   .image-text-block .image img {
     display: block; /* remove inline spacing issues */
     height: auto;
