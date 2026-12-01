@@ -10,6 +10,7 @@
 }
 
 .social-icons a {
+  display: inline-block;
   cursor: pointer;
   opacity: 0.8;
   padding: 0.2em;
@@ -19,17 +20,22 @@
   opacity: 1;
 }
 
-// Font Awesome picks the icon style by font-weight; keep header link
-// styles (font-weight: 300) from switching solid icons to missing glyphs.
-.social-icons a.fa-solid {
-  font-weight: 900;
-}
-
-.social-icons a.fa-brands {
-  font-weight: 400;
-}
-
 .social-icons iframe[title=Flattr] {
   position: relative;
   top: 0.1em;
+}
+
+// Inline SVG icons (Font Awesome Free, CC BY 4.0) from _includes/icons.
+// They inherit the link color, so they follow light and dark mode.
+.icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
+.share-icon {
+  display: inline-block;
+  padding: 0.2em;
+  background-image: none;
 }

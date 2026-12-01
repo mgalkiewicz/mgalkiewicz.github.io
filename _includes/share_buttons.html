@@ -3,27 +3,27 @@
 
   <div class="share-links">
     {% if site.share_facebook %}
-      <a class="fa-brands fa-facebook" href="https://facebook.com/sharer.php?u={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}" rel="nofollow" target="_blank" title="{{ site.text.share_buttons.facebook }}"></a>
+      <a class="share-icon" aria-label="Share on Facebook" href="https://facebook.com/sharer.php?u={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}" rel="nofollow" target="_blank">{% include icons/facebook.svg %}</a>
     {% endif %}
 
     {% if site.share_twitter %}
-      <a class="fa-brands fa-x-twitter" href="https://x.com/intent/post?text={{ page.title | cgi_escape }}&amp;url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}" rel="nofollow" target="_blank" title="{{ site.text.share_buttons.twitter }}"></a>
+      <a class="share-icon" aria-label="Share on X" href="https://x.com/intent/post?text={{ page.title | cgi_escape }}&amp;url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}" rel="nofollow" target="_blank">{% include icons/x-twitter.svg %}</a>
     {% endif %}
 
     {% if site.share_linkedin %}
-      <a class="fa-brands fa-linkedin" href="http://www.linkedin.com/shareArticle?url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;title={{ page.title | cgi_escape }}" rel="nofollow" target="_blank" title="{{ site.text.share_buttons.linkedin }}"></a>
+      <a class="share-icon" aria-label="Share on LinkedIn" href="http://www.linkedin.com/shareArticle?url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;title={{ page.title | cgi_escape }}" rel="nofollow" target="_blank">{% include icons/linkedin.svg %}</a>
     {% endif %}
 
     {% if site.share_tumblr %}
-      <a class="fa-brands fa-tumblr" href="http://www.tumblr.com/share/link?url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;name={{ page.title | cgi_escape }}" rel="nofollow" target="_blank" title="{{ site.text.share_buttons.tumblr }}"></a>
+      <a class="share-icon" aria-label="Share on Tumblr" href="http://www.tumblr.com/share/link?url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;name={{ page.title | cgi_escape }}" rel="nofollow" target="_blank">{% include icons/tumblr.svg %}</a>
     {% endif %}
 
     {% if site.share_reddit %}
-      <a class="fa-brands fa-reddit" href="http://reddit.com/submit?url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;title={{ page.title | cgi_escape }}" rel="nofollow" target="_blank" title="{{ site.text.share_buttons.reddit }}"></a>
+      <a class="share-icon" aria-label="Share on Reddit" href="http://reddit.com/submit?url={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;title={{ page.title | cgi_escape }}" rel="nofollow" target="_blank">{% include icons/reddit.svg %}</a>
     {% endif %}
 
     {% if site.share_hackernews %}
-      <a class="fa-brands fa-hacker-news" onclick="parent.postMessage('submit','*')" href="https://news.ycombinator.com/submitlink?u={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;t={{ page.title | cgi_escape }}" rel="nofollow" target="_blank" title="{{ site.text.share_buttons.hackernews }}"></a>
+      <a class="share-icon" aria-label="Share on Hacker News" onclick="parent.postMessage('submit','*')" href="https://news.ycombinator.com/submitlink?u={{ site.url | cgi_escape }}{{ page.url | cgi_escape }}&amp;t={{ page.title | cgi_escape }}" rel="nofollow" target="_blank">{% include icons/hacker-news.svg %}</a>
     {% endif %}
   </div>
 </div>
