@@ -50,11 +50,12 @@ textarea {
 }
 
 .field-light {
-  background-color: white;
+  color: var(--color-text);
+  background-color: var(--color-field-bg);
   transition: box-shadow .2s ease;
   border-style: solid;
   border-width: $border-width;
-  border-color: $border-color;
+  border-color: var(--color-rule);
   border-radius: $border-radius;
 }
 

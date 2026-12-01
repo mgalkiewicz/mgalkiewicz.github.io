@@ -1,12 +1,12 @@
 /* Basscss Color Base */
 
 body {
-  color: $dark-gray;
-  background-color: white;
+  color: var(--color-text);
+  background-color: var(--color-bg);
 }
 
 a {
-  color: $blue;
+  color: var(--color-link);
   text-decoration: none;
 }
 
@@ -16,7 +16,7 @@ a:hover {
 
 pre,
 code {
-  background-color: $lighter-gray;
+  background-color: var(--color-inline-code-bg);
   border-radius: $border-radius;
 }
 
@@ -24,5 +24,5 @@ hr {
   border: 0;
   border-bottom-style: solid;
   border-bottom-width: $border-width;
-  border-bottom-color: $border-color;
+  border-bottom-color: var(--color-rule);
 }
