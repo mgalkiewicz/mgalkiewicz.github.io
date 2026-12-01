@@ -1,27 +1,29 @@
 a {
-  color: $link-color;
+  color: var(--color-link);
   background-image: linear-gradient(to top,
     rgba(0,0,0,0) 13%,
-    rgba($link-color,.8) 13%,
-    rgba($link-color,.8) 18%,
+    var(--color-link-underline) 13%,
+    var(--color-link-underline) 18%,
     rgba(0,0,0,0) 17%
   );
-  text-shadow: white 1px 0px 0px, white -1px 0px 0px;
+  // The shadow "cuts" the underline around descenders, so it must match
+  // the page background.
+  text-shadow: var(--color-bg) 1px 0px 0px, var(--color-bg) -1px 0px 0px;
 }
 
 a:hover,
 a:focus,
 a:active {
   border: 0;
-  color: $link-hover-color;
+  color: var(--color-link-hover);
   text-decoration: none;
   background-image: linear-gradient(to top,
     rgba(0,0,0,0) 13%,
-    rgba($link-hover-color,.8) 13%,
-    rgba($link-hover-color,.8) 17%,
+    var(--color-link-hover-underline) 13%,
+    var(--color-link-hover-underline) 17%,
     rgba(0,0,0,0) 17%
   );
-  text-shadow: white 1px 0px 0px, white -1px 0px 0px;
+  text-shadow: var(--color-bg) 1px 0px 0px, var(--color-bg) -1px 0px 0px;
 }
 
 // Correct issues with buttons
@@ -47,7 +49,7 @@ button,
 .anchorjs-link:focus,
 .anchorjs-link:active{
     border: 0;
-    color: $link-hover-color;
+    color: var(--color-link-hover);
     text-shadow: none;
     background-image: none;
 }
