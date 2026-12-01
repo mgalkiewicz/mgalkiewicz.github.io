@@ -83,7 +83,7 @@ People often tell me my strengths lie in:
 
 - Discipline and commitment
 - Quickly assessing systems for gaps, contradictions, and inefficiencies
-- Asking sharp, sometimes uncomfortable, questions
+- Asking uncomfortable questions
 - Building relationships and trust quickly
 
 ---
