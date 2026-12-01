@@ -29,24 +29,9 @@ enable_anchorjs: false
 # Preview image for social media aka og:image and twitter:image
 post_preview_image: false
 
-# Facebook Page integration
-# (for instant articles and other stuff)
-fb_page: false
-fb_page_id:
-
 # Disqus post comments
 # (leave blank to disable Disqus)
 disqus_shortname:
-
-# txtpen post comments
-# (leave blank to disable txtpen)
-txtpen_sitename:
-
-# Facebook Comments plugin
-# (leave blank to disable Facebook Comments, otherwise set it to true)
-facebook_comments:
-facebook_appid:
-facebook_comments_number: 10
 
 # Social icons
 github_username:
@@ -56,7 +41,6 @@ stackoverflow_id:
 twitter_username: mgalkiewicz
 skype_username:
 steam_nickname:
-google_plus_id:
 linkedin_username: mgalkiewicz
 angellist_username:
 medium_id:
@@ -71,12 +55,9 @@ show_sharing_icons: false
 # Change to 'true' to enable individual icons
 share_facebook: false
 share_twitter: false
-share_googleplus: false
 share_linkedin: false
-share_digg: false
 share_tumblr: false
 share_reddit: false
-share_stumbleupon: false
 share_hackernews: false
 
 text:
@@ -87,12 +68,9 @@ text:
     text:         'Share this post!'
     facebook:     'Share on Facebook'
     twitter:      'Share on Twitter'
-    googleplus:   'Share on Google+'
     linkedin:     'Share on LinkedIn'
-    digg:         'Share on Digg'
     tumblr:       'Share on Tumblr'
     reddit:       'Share on Reddit'
-    stumbleupon:  'Share on StumbleUpon'
     hackernews:   'Share on Hacker News'
   post:
     updated:        'Updated'
@@ -114,8 +92,6 @@ text:
 
 # Build settings
 markdown:     kramdown
-redcarpet:
-  extensions: ['smart', 'tables', 'with_toc_data']
 permalink:    pretty
 paginate:     4
 sass:
