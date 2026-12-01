@@ -21,11 +21,13 @@
 
     <!-- Preload the fonts used above the fold so text renders in them
          right away instead of flashing a fallback font first -->
-    <link rel="preload" href="/fonts/merriweather-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/merriweather-normal-300-latin.woff2" as="font" type="font/woff2" crossorigin>
     {% if page.layout == 'post' or paginator %}<!-- italic: post dates -->
-    <link rel="preload" href="/fonts/merriweather-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/merriweather-italic-300-latin.woff2" as="font" type="font/woff2" crossorigin>
     {% endif %}
     <link rel="preload" href="/fonts/lato-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Lato 300: buttons, pagination and the consent banner -->
+    <link rel="preload" href="/fonts/lato-300-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ "/css/pixyll.css" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}" type="text/css">
