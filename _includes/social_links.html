@@ -1,49 +1,49 @@
 <div class="social-icons">
   <div class="social-icons-right">
     {% if site.github_username %}
-      <a class="fa-brands fa-github" href="https://github.com/{{ site.github_username }}"></a>
+      <a class="social-icon" aria-label="GitHub" href="https://github.com/{{ site.github_username }}">{% include icons/github.svg %}</a>
     {% endif %}
     {% if site.reddit_username %}
-    <a class="fa-brands fa-reddit" href="https://reddit.com/user/{{ site.reddit_username }}"></a>
+    <a class="social-icon" aria-label="Reddit" href="https://reddit.com/user/{{ site.reddit_username }}">{% include icons/reddit.svg %}</a>
     {% endif %}
     {% if site.bitbucket_username %}
-      <a class="fa-brands fa-bitbucket" href="https://bitbucket.org/{{ site.bitbucket_username }}"></a>
+      <a class="social-icon" aria-label="Bitbucket" href="https://bitbucket.org/{{ site.bitbucket_username }}">{% include icons/bitbucket.svg %}</a>
     {% endif %}
     {% if site.stackoverflow_id %}
-      <a class="fa-brands fa-stack-overflow" href="https://stackoverflow.com/users/{{ site.stackoverflow_id }}"></a>
+      <a class="social-icon" aria-label="Stack Overflow" href="https://stackoverflow.com/users/{{ site.stackoverflow_id }}">{% include icons/stack-overflow.svg %}</a>
     {% endif %}
-    <a class="fa-solid fa-rss" href="{{ "/feed.xml" | prepend: site.baseurl }}"></a>
+    <a class="social-icon" aria-label="RSS feed" href="{{ "/feed.xml" | prepend: site.baseurl }}">{% include icons/rss.svg %}</a>
     {% if site.twitter_username %}
-      <a class="fa-brands fa-x-twitter" href="https://x.com/{{ site.twitter_username }}"></a>
+      <a class="social-icon" aria-label="X" href="https://x.com/{{ site.twitter_username }}">{% include icons/x-twitter.svg %}</a>
     {% endif %}
     {% if site.steam_nickname %}
-      <a class="fa-brands fa-steam" href="http://steamcommunity.com/id/{{ site.steam_nickname }}"></a>
+      <a class="social-icon" aria-label="Steam" href="http://steamcommunity.com/id/{{ site.steam_nickname }}">{% include icons/steam.svg %}</a>
     {% endif %}
     {% if site.email %}
-      <a class="fa-solid fa-envelope" href="mailto:{{ site.email }}"></a>
+      <a class="social-icon" aria-label="Email" href="mailto:{{ site.email }}">{% include icons/envelope.svg %}</a>
     {% endif %}
     {% if site.linkedin_username %}
-      <a class="fa-brands fa-linkedin" href="https://www.linkedin.com/in/{{ site.linkedin_username }}"></a>
+      <a class="social-icon" aria-label="LinkedIn" href="https://www.linkedin.com/in/{{ site.linkedin_username }}">{% include icons/linkedin.svg %}</a>
     {% endif %}
     {% if site.angellist_username %}
-      <a class="fa-brands fa-angellist" href="https://angel.co/{{ site.angellist_username }}"></a>
+      <a class="social-icon" aria-label="AngelList" href="https://angel.co/{{ site.angellist_username }}">{% include icons/angellist.svg %}</a>
     {% endif %}
     {% if site.medium_id %}
-      <a class="fa-brands fa-medium" href="https://medium.com/@{{ site.medium_id }}"></a>
+      <a class="social-icon" aria-label="Medium" href="https://medium.com/@{{ site.medium_id }}">{% include icons/medium.svg %}</a>
     {% endif %}
     {% if site.telegram_username %}
-      <a class="fa-brands fa-telegram" href="https://t.me/{{ site.telegram_username }}"></a>
+      <a class="social-icon" aria-label="Telegram" href="https://t.me/{{ site.telegram_username }}">{% include icons/telegram.svg %}</a>
     {% endif %}
     {% if site.vk_id %}
-      <a class="fa-brands fa-vk" href="https://vk.com/{{ site.vk_id }}"></a>
+      <a class="social-icon" aria-label="VK" href="https://vk.com/{{ site.vk_id }}">{% include icons/vk.svg %}</a>
     {% endif %}
   </div>
   <div class="right">
     {% if site.bitcoin_url %}
-      <a class="fa-brands fa-bitcoin" href="{{ site.bitcoin_url }}"></a>
+      <a class="social-icon" aria-label="Bitcoin" href="{{ site.bitcoin_url }}">{% include icons/bitcoin.svg %}</a>
     {% endif %}
     {% if site.paypal_url %}
-      <a class="fa-brands fa-paypal" href="{{ site.paypal_url }}"></a>
+      <a class="social-icon" aria-label="PayPal" href="{{ site.paypal_url }}">{% include icons/paypal.svg %}</a>
     {% endif %}
     {% if site.flattr_button %}
       {{ site.flattr_button }}
