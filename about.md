@@ -38,6 +38,12 @@ tags: about
     .image-text-block .image {
       margin: 0 0 1em 0;
     }
+
+    /* In the stacked layout the 300px flex-basis would act as a minimum
+       height and leave a gap before the next heading. */
+    .image-text-block .text {
+      flex: none;
+    }
   }
 </style>
 
