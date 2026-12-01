@@ -3,6 +3,7 @@ layout: page
 title: Privacy
 permalink: /privacy/
 meta_robots: noindex, follow
+sitemap: false
 ---
 
 This site is run by Maciej Galkiewicz (contact details in the

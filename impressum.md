@@ -3,6 +3,7 @@ layout: page
 title: Impressum
 permalink: /impressum/
 meta_robots: noindex, follow
+sitemap: false
 ---
 
 Maciej Galkiewicz<br>
