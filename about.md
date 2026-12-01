@@ -22,6 +22,12 @@ tags: about
     margin-left: 30px;
   }
 
+  /* Inside the flex box this margin can't collapse with the heading's,
+     so it would add extra space before "My Work". */
+  .image-text-block .text p:last-child {
+    margin-bottom: 0;
+  }
+
   .image-text-block .image img {
     display: block; /* remove inline spacing issues */
     height: auto;
@@ -37,6 +43,12 @@ tags: about
 
     .image-text-block .image {
       margin: 0 0 1em 0;
+    }
+
+    /* In the stacked layout the 300px flex-basis would act as a minimum
+       height and leave a gap before the next heading. */
+    .image-text-block .text {
+      flex: none;
     }
   }
 </style>
