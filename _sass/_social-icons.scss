@@ -9,14 +9,24 @@
   width: 100%;
 }
 
-.social-icons a.fa {
+.social-icons a {
   cursor: pointer;
   opacity: 0.8;
   padding: 0.2em;
 }
 
-.social-icons a.fa:hover {
+.social-icons a:hover {
   opacity: 1;
+}
+
+// Font Awesome picks the icon style by font-weight; keep header link
+// styles (font-weight: 300) from switching solid icons to missing glyphs.
+.social-icons a.fa-solid {
+  font-weight: 900;
+}
+
+.social-icons a.fa-brands {
+  font-weight: 400;
 }
 
 .social-icons iframe[title=Flattr] {
