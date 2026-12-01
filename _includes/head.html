@@ -75,13 +75,5 @@
     <link rel="icon" type="image/png" href="/favicon-192x192.png" sizes="192x192">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-    {% if site.google_analytics and jekyll.environment == 'production' %}
-    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', '{{ site.google_analytics }}');
-    </script>
-    {% endif %}
+    <!-- Google Analytics is loaded by _includes/consent.html, only after consent -->
 </head>

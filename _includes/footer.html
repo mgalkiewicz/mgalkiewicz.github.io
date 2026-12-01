@@ -2,9 +2,11 @@
   <div class="measure">
     <small>
       © {{ site.author }} {{ site.time | date: "%Y" }}
+      · <button type="button" class="footer-link-button" data-consent="open">Cookie settings</button>
     </small>
   </div>
 </footer>
+{% include consent.html %}
 {% if site.enable_anchorjs %}<!-- AnchorJS -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/3.0.0/anchor.min.js"></script>
 <script>
