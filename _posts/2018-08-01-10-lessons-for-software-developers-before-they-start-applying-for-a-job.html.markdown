@@ -68,7 +68,7 @@ On the other hand, the industry is pressured by market forces to lower its expec
 ## Conclusion
 Understanding one’s values and goals is crucial in finding the optimal, supportive environment. The exuberance of the market with its favorable circumstances for applicants is a double-edged sword. The applicants who forget the rules of competition might be left behind in the long run. Mentorship, honest feedback, and self-evaluation are still important factors in true professional growth.
 
-If you happen to be a software developer, I suggest that you take a look at [our job board](https://ragnarson.com/careers). All candidates receive honest yet encouraging feedback no matter the results of the process. If you just need some guidance, feel free to share any questions and/or comments on [Twitter](https://twitter.com/mgalkiewicz/) or via [email](mailto:macias@ragnarson.com).
+If you happen to be a software developer, I suggest that you take a look at [our job board](https://ragnarson.com/careers). All candidates receive honest yet encouraging feedback no matter the results of the process. If you just need some guidance, feel free to share any questions and/or comments on [Twitter](https://twitter.com/mgalkiewicz/).
 
 ---
 Originally published at [blog.ragnarson.com](https://blog.ragnarson.com/2018/08/01/10-lessons-for-software-developers-before-they-start-applying-for-a-job.html) on August 1, 2018.
