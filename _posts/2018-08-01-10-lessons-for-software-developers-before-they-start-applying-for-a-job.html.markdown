@@ -24,7 +24,7 @@ Software houses are the most common employers. They acquire software projects fr
 In short, developers have plenty of options in the job market and also hold some leverage over companies that are in need of talent. Employers are quick to identify potential job applicants in order to attract them. In our opinion, in many cases, such dynamics exacerbate the essence of the problem, which will be described in more detail below. This is also, most likely, not the only issue. However, this article aims to provide some perspective regarding what can be improved in relation to developers rather than offering a comprehensive study of the industry’s misdeeds.
 
 ## Recruitment process
-Interviews with candidates are the most important tool in [our recruitment process](http://jobs.ragnarson.com/). They allow both sides to get to know each other to make certain there is a fit. In order to ensure long-term satisfaction, such an evaluation is crucial. More information about our recruitment process can be found in [this video](https://www.facebook.com/ragnarson/videos/2471115819580914/) (Polish language only).
+Interviews with candidates are the most important tool in our recruitment process. They allow both sides to get to know each other to make certain there is a fit. In order to ensure long-term satisfaction, such an evaluation is crucial. More information about our recruitment process can be found in [this video](https://www.facebook.com/ragnarson/videos/2471115819580914/) (Polish language only).
 
 Before we delve into our insights based on interviews, one important caveat must be mentioned. **What we like or don’t prefer in our candidates is not necessarily true for other employers.** Every company has its own unique situation and accepts candidates based on its own specific requirements. **Our suggestions might be useless for some developers.** Nevertheless, these lessons can be generally helpful regardless of any specific context.
 
@@ -68,7 +68,7 @@ On the other hand, the industry is pressured by market forces to lower its expec
 ## Conclusion
 Understanding one’s values and goals is crucial in finding the optimal, supportive environment. The exuberance of the market with its favorable circumstances for applicants is a double-edged sword. The applicants who forget the rules of competition might be left behind in the long run. Mentorship, honest feedback, and self-evaluation are still important factors in true professional growth.
 
-If you happen to be a software developer, I suggest that you take a look at [our job board](http://jobs.ragnarson.com/). All candidates receive honest yet encouraging feedback no matter the results of the process. If you just need some guidance, feel free to share any questions and/or comments on [Twitter](https://twitter.com/mgalkiewicz/) or via [email](mailto:macias@ragnarson.com).
+If you happen to be a software developer, I suggest that you take a look at [our job board](https://ragnarson.com/careers). All candidates receive honest yet encouraging feedback no matter the results of the process. If you just need some guidance, feel free to share any questions and/or comments on [Twitter](https://twitter.com/mgalkiewicz/) or via [email](mailto:macias@ragnarson.com).
 
 ---
 Originally published at [blog.ragnarson.com](https://blog.ragnarson.com/2018/08/01/10-lessons-for-software-developers-before-they-start-applying-for-a-job.html) on August 1, 2018.

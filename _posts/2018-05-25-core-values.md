@@ -38,7 +38,7 @@ Everyone made suggestions based on what they thought was important. We came up w
 *  We give back to the community;
 * We are goal-oriented.
 
-The next step was to categorize these proposals into a few core values and to clarify each one with a short description. Since we liked [how Zappos accomplished this step](https://www.zapposinsights.com/about/core-values), we mimicked their process. After a few months, we had a first draft that was ready to be reviewed by the entire company for feedback.
+The next step was to categorize these proposals into a few core values and to clarify each one with a short description. Since we liked [how Zappos accomplished this step](https://web.archive.org/web/20180808081353/https://www.zapposinsights.com/about/core-values), we mimicked their process. After a few months, we had a first draft that was ready to be reviewed by the entire company for feedback.
 
 We were a little bit concerned about the commitment of our developers to this feedback process. They typically prefer to code rather than talk about values. Nevertheless, everyone was asked to spend at least 30-60 minutes reviewing the document to provide comments and suggestions. People had two weeks to review it, and we also encouraged them to examine their own values by providing them instructions on the [mountains and valleys exercise](http://www.culturesync.net/toolbox/mountains-and-valleys/). We collected a lot of feedback that, taken together with the draft, served as excellent raw material for our final version.
 
@@ -48,7 +48,7 @@ Describing the values of an organization is a daunting, challenging task. While 
 The entire process took us almost a year to complete. Fortunately, this time allowed us to look at the document with fresh eyes a few months later. It was much easier to diagnose the problems after taking time to reflect on the process. In the meantime, we also came across [a presentation from Reed Hastings](https://www.slideshare.net/reed2001/culture-1798664), the CEO of Netflix, about their culture. We appreciated the way in which their values were described using only a few simple and short sentences.
 I’m not exactly sure, but this might have been the turning point when we learned an important lesson. **Having core values on a piece of paper is merely a tool**. It will never convey the entire message, nor is it intended to do so. It’s useful to have a list of core values, but the more meaningful outcome is evident in our daily behavior. *If people act upon our values on a daily basis, it was worth the effort to state them. It also means that we need to actively learn from each other what these core values might mean in different contexts.*
 
-With guidance from the presentation given by Mr. Hastings and after numerous discussions, we developed [a solid description of our core values](https://ragnarson.com/core-values/) that hasn’t changed much over time.
+With guidance from the presentation given by Mr. Hastings and after numerous discussions, we developed [a solid description of our core values](https://web.archive.org/web/20190125104022/https://ragnarson.com/core-values/) that hasn’t changed much over time.
 
 ### Learning about the company and its values
 The last stage before publishing our values, arguably the most important step, was mutual learning and an integrity test. Everyone was asked to prepare himself and herself for the meeting. The goal was to check if the defined values truly reflected our company and to clarify what each of us understood by the descriptions. All of the employees were divided into smaller groups of 5 to 8 people. We held online meetings since we are a remote company. [^3] Each group spent around 3 hours discussing the values that we had defined. Our employees were well-prepared, active in the discussions, and willing to share their insights.
@@ -63,7 +63,7 @@ It was a tremendously helpful activity that allowed us to better understand ours
 
 ## Acting upon your values makes all the difference
 As of today (May 2018), it has been two years since we completed this process. It’s hard to accurately measure how much guidance the values provide for us on a daily basis. However, they are an integral part of our business processes:
-* Recruitment - [the third stage of our recruitment process](http://jobs.ragnarson.com/) was created to ensure that there is a cultural fit between the company and our future employees
+* Recruitment - the third stage of our recruitment process was created to ensure that there is a cultural fit between the company and our future employees
 * Evaluation and feedback – these values are an essential component during our [self-set-salary process](https://maciejgalkiewicz.com/2018/05/08/self-set-salaries/)
 * Sales – they are used to evaluate potential customers to make sure that we will be able to work together effectively and harmoniously
 * Day-to-day collaboration on our projects
