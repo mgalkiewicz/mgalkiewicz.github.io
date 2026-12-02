@@ -28,3 +28,46 @@
   vertical-align: -0.125em;
   fill: currentColor;
 }
+
+// Theme switcher: a plain icon like the links next to it (no frame),
+// separated from them by a thin divider. The icon shows the current mode.
+.social-icons-divider {
+  display: inline-block;
+  width: 1px;
+  height: .9em;
+  margin: 0 .3em;
+  vertical-align: -0.1em;
+  background-color: var(--color-rule);
+}
+
+.theme-toggle {
+  display: inline-block;
+  padding: 0.2em;
+  font: inherit;
+  line-height: inherit;
+  color: var(--color-heading);
+  background: none;
+  border: 0;
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  opacity: 1;
+}
+
+.theme-toggle .theme-icon {
+  display: none;
+}
+
+.theme-toggle .theme-icon-desktop,
+.theme-toggle[data-mode="light"] .theme-icon-sun,
+.theme-toggle[data-mode="dark"] .theme-icon-moon {
+  display: inline-block;
+}
+
+.theme-toggle[data-mode="light"] .theme-icon-desktop,
+.theme-toggle[data-mode="dark"] .theme-icon-desktop {
+  display: none;
+}

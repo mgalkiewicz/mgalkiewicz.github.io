@@ -7,6 +7,40 @@
     {% if site.linkedin_username %}
       <a class="social-icon" aria-label="LinkedIn" href="https://www.linkedin.com/in/{{ site.linkedin_username }}">{% include icons/linkedin.svg %}</a>
     {% endif %}
+    <span class="social-icons-divider" aria-hidden="true"></span>
+    <button type="button" class="theme-toggle" aria-label="Theme: system" title="Theme: system">{% include icons/desktop.svg %}{% include icons/sun.svg %}{% include icons/moon.svg %}</button>
   </div>
 </div>
 <div class="clearfix"></div>
+<script>
+// Theme switcher: cycles System -> Light -> Dark. "System" follows the
+// device setting; Light/Dark are stored in localStorage and applied as
+// data-theme on <html> (see the early script in head.html).
+(function () {
+  var button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  var order = ['system', 'light', 'dark'];
+  var root = document.documentElement;
+
+  function current() { return root.getAttribute('data-theme') || 'system'; }
+  function label(mode) {
+    var text = 'Theme: ' + mode;
+    button.setAttribute('aria-label', text);
+    button.setAttribute('title', text);
+    button.setAttribute('data-mode', mode);
+  }
+
+  label(current());
+  button.addEventListener('click', function () {
+    var next = order[(order.indexOf(current()) + 1) % order.length];
+    if (next === 'system') {
+      root.removeAttribute('data-theme');
+      try { localStorage.removeItem('theme'); } catch (e) {}
+    } else {
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    }
+    label(next);
+  });
+})();
+</script>
