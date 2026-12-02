@@ -8,3 +8,6 @@ _config.gh-pages.yml
 
 Gemfile.lock
 .ruby-version
+
+# Local Claude Code / preview settings
+.claude/
