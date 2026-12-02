@@ -1,3 +1,52 @@
-<div style="display: flex; justify-content: center; margin-top: 2rem;">
-  <script async data-uid="20324fe73a" src="https://maciej-galkiewicz.kit.com/20324fe73a/index.js"></script>
-</div>
+<!--
+  Newsletter sign-up. A plain form that submits straight to Kit: no Kit
+  script is loaded, so nothing reaches Kit (and nothing is stored on the
+  reader's device) unless someone actually subscribes. With JavaScript the
+  result is shown inline; without it, the browser posts the form and Kit
+  shows its own confirmation page.
+-->
+<form class="newsletter" action="https://app.kit.com/forms/8184109/subscriptions" method="post">
+  <h2 class="newsletter-title">Join the Newsletter</h2>
+  <p class="newsletter-intro">Subscribe to get my latest content by email.</p>
+  <div class="newsletter-fields">
+    <label class="newsletter-label" for="newsletter-email">Email address</label>
+    <input class="newsletter-input" id="newsletter-email" type="email" name="email_address"
+           placeholder="Email address" autocomplete="email" required>
+    <label class="newsletter-label" for="newsletter-name">First name</label>
+    <input class="newsletter-input" id="newsletter-name" type="text" name="fields[first_name]"
+           placeholder="First name" autocomplete="given-name">
+    <button class="newsletter-button" type="submit">Subscribe</button>
+  </div>
+  <p class="newsletter-status" role="status" aria-live="polite"></p>
+  <p class="newsletter-note">I won't send you spam. Unsubscribe at any time.</p>
+</form>
+<script>
+(function () {
+  var form = document.querySelector('.newsletter');
+  if (!form || !window.fetch) return;
+  var status = form.querySelector('.newsletter-status');
+  var button = form.querySelector('.newsletter-button');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    button.disabled = true;
+    status.className = 'newsletter-status';
+    status.textContent = 'Subscribing…';
+    fetch(form.action, {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: new FormData(form)
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (data) {
+        if (!res.ok || data.status === 'failed') throw data;
+        form.classList.add('is-done');
+        status.textContent = 'Thanks! Please check your inbox to confirm your subscription.';
+      });
+    }).catch(function () {
+      status.className = 'newsletter-status is-error';
+      status.textContent = 'Something went wrong. Please check your email address and try again.';
+      button.disabled = false;
+    });
+  });
+})();
+</script>

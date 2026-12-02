@@ -29,10 +29,11 @@ Google Analytics does not load until you accept. Legal basis: your consent
 (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw it at any time:
 <button type="button" class="consent-reopen" data-consent="open">Change your choice</button>
 
-**Newsletter.** The sign-up form on posts is provided by Kit (Kit, Inc., USA)
-and loads from Kit's servers. If you subscribe, Kit stores your email address
-and first name (if given) to send you the newsletter, and records whether you
-open emails or click links in them. Legal basis: your consent (Art. 6(1)(a)
+**Newsletter.** The newsletter is sent with Kit (Kit, Inc., USA). The sign-up
+form on posts is part of this site and contacts Kit only when you click
+Subscribe. Kit then stores your email address and first name (if given) to
+send you the newsletter, and records whether you open emails or click links
+in them. Legal basis: your consent (Art. 6(1)(a)
 GDPR). Unsubscribe at any time via the link in every email. See
 [Kit's privacy policy](https://kit.com/privacy).
 
