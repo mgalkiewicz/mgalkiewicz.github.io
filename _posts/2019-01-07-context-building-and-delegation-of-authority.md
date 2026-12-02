@@ -123,7 +123,7 @@ In a relatively short time, we experienced numerous positive results from both a
 ## The main drivers of change
 There were two main drivers of change behind most of our improvements:
 1. expanding the context available to our team by being more transparent and developing new tools
-1. [empowering the team](https://ragnarson.com/our-story/) to become more self-sufficient and responsible by delegating control and authority
+1. [empowering the team](https://web.archive.org/web/20190125104242/https://ragnarson.com/our-story/) to become more self-sufficient and responsible by delegating control and authority
 
 In my opinion, it would have been impossible to create a similar environment without a certain mindset among the top management. If Mariusz, Grzegorz or I had a hard time being more transparent or handing over control of different aspects of the company, we would still be trying to run the show and limiting the potential of the entire organization. **The prerequisite of a bigger change was a shift in our own thinking and approach.** I’m emphasizing this point not to show off our brilliance. On the contrary, our poor leadership significantly contributed to the substandard state of the company in the past. We had to grow first to allow our employees to grow.
 

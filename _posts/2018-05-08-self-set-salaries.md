@@ -77,7 +77,7 @@ During the first workshop, we didn’t know how to encourage people to share neg
 Fortunately, we already had everything we needed to fix these two problems in place.
 
 #### Core Values
-I am extremely proud of our company’s culture. It took us numerous months to identify and state them explicitly. Everyone was involved in the process of formulating [our core values](https://ragnarson.com/core-values/). [^3] What I am even more pleased about is the fact that we truly live by them. Therefore, it was natural to put them to use during these workshops.
+I am extremely proud of our company’s culture. It took us numerous months to identify and state them explicitly. Everyone was involved in the process of formulating [our core values](https://web.archive.org/web/20190125104022/https://ragnarson.com/core-values/). [^3] What I am even more pleased about is the fact that we truly live by them. Therefore, it was natural to put them to use during these workshops.
 
 What we failed to do during the first two workshops was to present an example of an effective evaluation on which they could base theirs. We did provide one later on, and it not only helped our employees to become better evaluators but also made the feedback more comprehensive and structured.
 
@@ -92,10 +92,10 @@ The management team had been conducting one-on-ones with our employees for quite
 During the second workshop, we realized that collecting feedback from our peers every 6 months might not be enough. People wanted more frequent and specific feedback. We invited them to do so by proposing a simple framework that allowed them to consult with their peers more regularly.
 
 ## Conclusion
-It’s extremely difficult to measure our approach against a traditional one. We could evaluate which approach was more profitable over time, but for now, the experiment has been too short in duration for any accurate analysis. On the other hand, how do you determine the true value of the positive feedback that you receive from the people with whom you work? So far, it’s been a rewarding and valuable experience. It’s [the kind of environment that we envisioned](https://ragnarson.com/our-story/). I am curious how you and your company have experimented and the approaches that you have tried. What are your experiences with the self-management approach? What has been successful, and what have been the pitfalls? Feel free to share any questions and comments on [Twitter](https://twitter.com/mgalkiewicz/).
+It’s extremely difficult to measure our approach against a traditional one. We could evaluate which approach was more profitable over time, but for now, the experiment has been too short in duration for any accurate analysis. On the other hand, how do you determine the true value of the positive feedback that you receive from the people with whom you work? So far, it’s been a rewarding and valuable experience. It’s [the kind of environment that we envisioned](https://web.archive.org/web/20190125104242/https://ragnarson.com/our-story/). I am curious how you and your company have experimented and the approaches that you have tried. What are your experiences with the self-management approach? What has been successful, and what have been the pitfalls? Feel free to share any questions and comments on [Twitter](https://twitter.com/mgalkiewicz/).
 
 ## Notes
-[^1]: Laloux’s book is not flawless. I suggest to have a look at its [review by Zaid Hassan](https://social-labs.org/is-teal-the-new-black/). You should be wary of proposed solutions and evaluate them carefully with your local context in mind.
+[^1]: Laloux’s book is not flawless. I suggest to have a look at its [review by Zaid Hassan](https://web.archive.org/web/20181008084324/https://social-labs.org/is-teal-the-new-black/). You should be wary of proposed solutions and evaluate them carefully with your local context in mind.
 
 [^2]: More about scale effect and the tragedy of the commons can be found in [Living Within Limits by Garrett Hardin](https://www.goodreads.com/book/show/689941.Living_Within_Limits); [Dunbar’s number](https://en.wikipedia.org/wiki/Dunbar's_number) might be useful as well
 
