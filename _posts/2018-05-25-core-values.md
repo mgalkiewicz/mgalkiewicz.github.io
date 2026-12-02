@@ -77,7 +77,7 @@ It’s inconceivable to imagine a successful company that does not have a strong
 Here is [a humorous presentation on our company’s values](https://gist.github.com/mgalkiewicz/f0a61b3707233fed5a73cf964666274e) prepared by Maciej Małecki, one of our former developers.
 
 {: .center }
-[![Learn new things](/images/learn-new-things.gif)](https://gist.github.com/mgalkiewicz/f0a61b3707233fed5a73cf964666274e)
+[![Learn new things](/images/learn-new-things.webp)](https://gist.github.com/mgalkiewicz/f0a61b3707233fed5a73cf964666274e)
 
 ## Notes
 [^1]: Want to know more about what a culture is, what it isn’t, and how to change it? Consider watching - [How to Start a Cultural Revolution by Ben Horowitz (Andreessen Horowitz) at Startup Grind Global](https://www.youtube.com/watch?v=YVVick2kf8c&feature=share).
