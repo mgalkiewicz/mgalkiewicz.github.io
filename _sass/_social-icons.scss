@@ -29,8 +29,9 @@
   fill: currentColor;
 }
 
-// Theme switcher: a plain icon like the links next to it (no frame),
-// separated from them by a thin divider. The icon shows the current mode.
+// Theme menu: a plain icon like the links next to it (no frame), separated
+// from them by a thin divider. Clicking it opens a small System / Light /
+// Dark menu; the icon shows the current choice.
 .social-icons-divider {
   display: inline-block;
   width: 1px;
@@ -38,6 +39,11 @@
   margin: 0 .3em;
   vertical-align: -0.1em;
   background-color: var(--color-rule);
+}
+
+.theme-menu {
+  position: relative;
+  display: inline-block;
 }
 
 .theme-toggle {
@@ -53,8 +59,17 @@
 }
 
 .theme-toggle:hover,
-.theme-toggle:focus-visible {
+.theme-toggle:focus-visible,
+.theme-toggle[aria-expanded="true"] {
   opacity: 1;
+}
+
+// The sun, moon and monitor glyphs fill more of their box than the RSS,
+// email and LinkedIn glyphs; scale them so they look the same size.
+.theme-icon {
+  width: .875em;
+  height: .875em;
+  vertical-align: 0;
 }
 
 .theme-toggle .theme-icon {
@@ -71,3 +86,56 @@
 .theme-toggle[data-mode="dark"] .theme-icon-desktop {
   display: none;
 }
+
+.theme-options {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  z-index: 50;
+  transform: translateX(-50%);
+  min-width: 8.5rem;
+  margin: .25rem 0 0;
+  padding: .25rem;
+  list-style: none;
+  text-align: left;
+  font-family: $heading-font-family;
+  font-size: .85rem;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-rule);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+}
+
+.theme-options[hidden] {
+  display: none;
+}
+
+.theme-options li {
+  margin: 0;
+}
+
+.theme-options button {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  width: 100%;
+  padding: .45em .6em;
+  font: inherit;
+  color: var(--color-text);
+  background: none;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.theme-options button:hover,
+.theme-options button:focus-visible {
+  background-color: var(--color-surface);
+  outline: none;
+}
+
+.theme-options button[aria-checked="true"] {
+  color: var(--color-link);
+  font-weight: 900;
+}
+
