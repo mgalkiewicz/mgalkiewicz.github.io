@@ -7,7 +7,7 @@ preview_image: images/peephole.jpg
 ---
 
 {: .center }
-![](/images/peephole.jpg)
+![View through a door peephole: a bright circle at the end of a dark metal tube](/images/peephole.jpg)
 *Knock, knock. Who’s there?*
 
 I’m asleep when I suddenly hear my intercom ring.

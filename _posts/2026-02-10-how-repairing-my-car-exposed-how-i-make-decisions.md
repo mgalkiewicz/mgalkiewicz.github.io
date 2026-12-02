@@ -7,7 +7,7 @@ preview_image: images/honda.jpg
 ---
 
 {: .center }
-![](/images/honda.jpg)
+![A white Honda sedan parked by a hedge on a quiet country road, with a small child walking along the road](/images/honda.jpg)
 *My old Honda, in the countryside with the youngest member of my family.*
 
 “The oil leaks, and the engine needs to be replaced,” was what I heard from a mechanic at a shop I’d used for many years.

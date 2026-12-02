@@ -8,7 +8,7 @@ preview_image: images/10-lessons-for-software-developers.jpg
 ---
 
 {: .center }
-![](/images/10-lessons-for-software-developers.jpg)
+![Street mural of rows of identical stormtrooper helmets with one Guy Fawkes mask in a black hat among them](/images/10-lessons-for-software-developers.jpg)
 *Photo by [Jon Tyson](https://unsplash.com/photos/eIhH7RTlTZA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on Unsplash*
 
 ## Introduction

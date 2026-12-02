@@ -7,7 +7,7 @@ preview_image: images/global-changer-team.jpg
 ---
 
 {: .center }
-![](/images/global-changer-team.jpg)
+![About 20 members of the Global Changer team standing together on a lawn in front of trees](/images/global-changer-team.jpg)
 *Global Changer’s team at their 2025 offsite.*
 
 In May 2021, after more than a year of building my pipeline, reviewing pitch decks, and talking with founders, I decided to make my first angel bet on a Berlin-based startup—Global Changer.

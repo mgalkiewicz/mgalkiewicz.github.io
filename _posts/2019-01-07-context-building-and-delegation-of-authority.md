@@ -7,7 +7,7 @@ preview_image: images/2018-10-workshop1.jpg
 ---
 
 {: .center }
-![](/images/2018-10-workshop1.jpg)
+![Group photo of about 25 Ragnarson team members, some seated on sofas and the rest standing behind them](/images/2018-10-workshop1.jpg)
 *The entire company at a feedback workshop in Lodz, Poland during October 2018.*
 
 ## Introduction
@@ -47,7 +47,7 @@ The software development market has been very favorable for suppliers for quite 
 The last of our critical issues related to human resources. As long as the team was relatively small, things seemed to go fine. However, when we got closer to 30 people and tried to leverage economies of scale, we ran into the problem of diseconomies of motivation. The amount of various HR-related problems grew exponentially. Many of them stemmed from a sense of dissatisfaction with certain aspects of our organization. For example, we lacked a clear career path and a transparent process for promotion. It became apparent that our company structure and internal processes required more attention.
 
 {: .center }
-![](/images/2018-10-workshop2.jpg)
+![Two workshop participants listening attentively](/images/2018-10-workshop2.jpg)
 *Feedback workshop, October 2018, Lodz, Poland*
 
 ## The road to improvement
@@ -117,7 +117,7 @@ The second important improvement was providing the team with a much better conte
 In a relatively short time, we experienced numerous positive results from both advancements. The engagement of the team increased significantly. They were not only more eager to act as interviewers but also improved the quality and scope of their appraisal. We also delivered more comprehensive feedback to our candidates and surprisingly sped up the entire process.
 
 {: .center }
-![](/images/2018-10-workshop3.jpg)
+![Team members sitting in a circle of office chairs in a bright room with large factory windows, in discussion](/images/2018-10-workshop3.jpg)
 *Feedback workshop, October 2018, Lodz, Poland*
 
 ## The main drivers of change
