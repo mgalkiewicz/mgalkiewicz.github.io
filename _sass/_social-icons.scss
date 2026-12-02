@@ -20,11 +20,6 @@
   opacity: 1;
 }
 
-.social-icons iframe[title=Flattr] {
-  position: relative;
-  top: 0.1em;
-}
-
 // Inline SVG icons (Font Awesome Free, CC BY 4.0) from _includes/icons.
 // They inherit the link color, so they follow light and dark mode.
 .icon {
@@ -32,10 +27,4 @@
   height: 1em;
   vertical-align: -0.125em;
   fill: currentColor;
-}
-
-.share-icon {
-  display: inline-block;
-  padding: 0.2em;
-  background-image: none;
 }
