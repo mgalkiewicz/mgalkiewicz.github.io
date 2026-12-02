@@ -7,6 +7,87 @@
     {% if site.linkedin_username %}
       <a class="social-icon" aria-label="LinkedIn" href="https://www.linkedin.com/in/{{ site.linkedin_username }}">{% include icons/linkedin.svg %}</a>
     {% endif %}
+    <span class="social-icons-divider" aria-hidden="true"></span>
+    <div class="theme-menu">
+      <button type="button" class="theme-toggle" aria-haspopup="true" aria-expanded="false"
+              aria-controls="theme-options" aria-label="Theme: System" title="Theme">{% include icons/desktop.svg %}{% include icons/sun.svg %}{% include icons/moon.svg %}</button>
+      <ul class="theme-options" id="theme-options" role="menu" aria-label="Theme" hidden>
+        <li role="none"><button type="button" role="menuitemradio" aria-checked="true" data-choice="system">{% include icons/desktop.svg %}System</button></li>
+        <li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-choice="light">{% include icons/sun.svg %}Light</button></li>
+        <li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-choice="dark">{% include icons/moon.svg %}Dark</button></li>
+      </ul>
+    </div>
   </div>
 </div>
 <div class="clearfix"></div>
+<script>
+// Theme menu: System follows the device setting; Light/Dark are stored in
+// localStorage and applied as data-theme on <html> (see the early script
+// in head.html, which applies a saved choice before the page is drawn).
+(function () {
+  var toggle = document.querySelector('.theme-toggle');
+  var menu = document.getElementById('theme-options');
+  if (!toggle || !menu) return;
+  var items = Array.prototype.slice.call(menu.querySelectorAll('[data-choice]'));
+  var root = document.documentElement;
+  var names = { system: 'System', light: 'Light', dark: 'Dark' };
+
+  function current() { return root.getAttribute('data-theme') || 'system'; }
+
+  function show(mode) {
+    toggle.setAttribute('data-mode', mode);
+    toggle.setAttribute('aria-label', 'Theme: ' + names[mode]);
+    items.forEach(function (item) {
+      item.setAttribute('aria-checked', item.getAttribute('data-choice') === mode ? 'true' : 'false');
+    });
+  }
+
+  function apply(mode) {
+    if (mode === 'system') {
+      root.removeAttribute('data-theme');
+      try { localStorage.removeItem('theme'); } catch (e) {}
+    } else {
+      root.setAttribute('data-theme', mode);
+      try { localStorage.setItem('theme', mode); } catch (e) {}
+    }
+    show(mode);
+  }
+
+  function open() {
+    menu.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+    var checked = menu.querySelector('[aria-checked="true"]') || items[0];
+    checked.focus();
+  }
+
+  function close(refocus) {
+    menu.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+    if (refocus) toggle.focus();
+  }
+
+  show(current());
+
+  toggle.addEventListener('click', function () {
+    if (menu.hidden) open(); else close(false);
+  });
+
+  items.forEach(function (item, i) {
+    item.addEventListener('click', function () {
+      apply(item.getAttribute('data-choice'));
+      close(true);
+    });
+    item.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowDown') { e.preventDefault(); items[(i + 1) % items.length].focus(); }
+      if (e.key === 'ArrowUp') { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+    });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !menu.hidden) close(true);
+  });
+  document.addEventListener('click', function (e) {
+    if (!menu.hidden && !e.target.closest('.theme-menu')) close(false);
+  });
+})();
+</script>

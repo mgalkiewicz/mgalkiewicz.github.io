@@ -1,8 +1,9 @@
 // Site color palette as CSS custom properties.
 //
 // Every themed color in the site reads from these variables. Light values
-// are the original Pixyll colors; dark mode (follows the reader's OS
-// setting via prefers-color-scheme) only redefines the variables.
+// are the original Pixyll colors; dark mode only redefines the variables.
+// Dark mode follows the reader's system setting unless they chose Light or
+// Dark in the header's theme switcher (data-theme on <html>).
 
 :root {
   --color-bg: #fff;
@@ -52,51 +53,70 @@
   --hljs-chunk: #{$light-gray};
 }
 
+// Dark palette, applied when the reader's system is dark (unless they
+// picked Light in the theme switcher) or when they picked Dark.
+@mixin dark-palette {
+  --color-bg: #1c1b1a;                // warm off-black
+  --color-text: #e2ded8;              // off-white
+  --color-heading: #f0ece6;
+  --color-summary: #a39e96;
+  --color-muted: #a39e96;
+  --color-nav: #bdb8b0;
+  --color-nav-hover: #f0ece6;
+
+  --color-link: #6cb2f5;
+  --color-link-underline: rgba(108, 178, 245, .8);
+  --color-link-hover: #a9d2fb;
+  --color-link-hover-underline: rgba(169, 210, 251, .8);
+
+  --color-border: #3a3734;
+  --color-rule: #3a3734;
+  --color-table-border: #3a3734;
+  --color-table-border-strong: #a39e96;
+
+  --color-surface: #252321;
+  --color-surface-hover: #2e2c29;
+  --color-surface-active: #252321;
+  --color-pagination-hover: #a9d2fb;
+  --color-inline-code-bg: #252321;
+  --color-field-bg: #252321;
+
+  --image-filter: brightness(.9);     // keep photos from glaring
+
+  --hljs-comment: #8a857d;
+  --hljs-keyword: #7fb4ff;
+  --hljs-name: #e2ded8;
+  --hljs-number: #8fd18f;
+  --hljs-string: #ff8f70;
+  --hljs-title: #ff8f70;
+  --hljs-type: #7fb4ff;
+  --hljs-tag: #7fb4ff;
+  --hljs-attribute: #8fd18f;
+  --hljs-regexp: #8fd18f;
+  --hljs-symbol: #ff7fb5;
+  --hljs-built-in: #7fb4ff;
+  --hljs-preprocessor: #8a857d;
+  --hljs-deletion: #4a2626;
+  --hljs-addition: #243f26;
+  --hljs-change: #7fb4ff;
+  --hljs-chunk: #a39e96;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
-    --color-bg: #1c1b1a;                // warm off-black
-    --color-text: #e2ded8;              // off-white
-    --color-heading: #f0ece6;
-    --color-summary: #a39e96;
-    --color-muted: #a39e96;
-    --color-nav: #bdb8b0;
-    --color-nav-hover: #f0ece6;
-
-    --color-link: #6cb2f5;
-    --color-link-underline: rgba(108, 178, 245, .8);
-    --color-link-hover: #a9d2fb;
-    --color-link-hover-underline: rgba(169, 210, 251, .8);
-
-    --color-border: #3a3734;
-    --color-rule: #3a3734;
-    --color-table-border: #3a3734;
-    --color-table-border-strong: #a39e96;
-
-    --color-surface: #252321;
-    --color-surface-hover: #2e2c29;
-    --color-surface-active: #252321;
-    --color-pagination-hover: #a9d2fb;
-    --color-inline-code-bg: #252321;
-    --color-field-bg: #252321;
-
-    --image-filter: brightness(.9);     // keep photos from glaring
-
-    --hljs-comment: #8a857d;
-    --hljs-keyword: #7fb4ff;
-    --hljs-name: #e2ded8;
-    --hljs-number: #8fd18f;
-    --hljs-string: #ff8f70;
-    --hljs-title: #ff8f70;
-    --hljs-type: #7fb4ff;
-    --hljs-tag: #7fb4ff;
-    --hljs-attribute: #8fd18f;
-    --hljs-regexp: #8fd18f;
-    --hljs-symbol: #ff7fb5;
-    --hljs-built-in: #7fb4ff;
-    --hljs-preprocessor: #8a857d;
-    --hljs-deletion: #4a2626;
-    --hljs-addition: #243f26;
-    --hljs-change: #7fb4ff;
-    --hljs-chunk: #a39e96;
+  :root:not([data-theme="light"]) {
+    @include dark-palette;
   }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  @include dark-palette;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
 }
