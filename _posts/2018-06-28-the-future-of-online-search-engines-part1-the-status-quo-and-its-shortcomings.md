@@ -7,7 +7,7 @@ preview_image: images/search-engines.jpg
 ---
 
 {: .center }
-![](/images/search-engines.jpg)
+![A person on a wooden bridge at night shining a flashlight beam into a starry sky](/images/search-engines.jpg)
 *Photo by [Dino Reichmuth](https://unsplash.com/photos/t9OGCATN-vg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on Unsplash*
 
 ## Introduction

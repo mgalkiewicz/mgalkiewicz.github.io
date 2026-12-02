@@ -64,7 +64,7 @@ I live in Berlin with my wife and two kids. I love riding motorcycles, listening
     </p>
   </div>
   <div class="image">
-    <img src="/images/me.jpg" style="max-width: 100%;">
+    <img src="/images/me.jpg" alt="Maciej Galkiewicz smiling, wearing a grey turtleneck, in front of a red-brick industrial building" style="max-width: 100%;">
   </div>
 </div>
 

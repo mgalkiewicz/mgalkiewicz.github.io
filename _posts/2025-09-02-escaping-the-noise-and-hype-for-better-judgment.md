@@ -7,7 +7,7 @@ preview_image: images/escaping-the-noise.jpg
 ---
 
 {: .center }
-![](/images/escaping-the-noise.jpg)
+![Abstract glitch pattern of horizontal pink, green and blue streaks, like a distorted screen](/images/escaping-the-noise.jpg)
 *Photo by [Michael Dziedzic](https://unsplash.com/photos/purple-and-yellow-abstract-painting-0W4XLGITrHg) on Unsplash*
 
 Another 15 minutes of my life eaten up by LinkedIn’s feed.

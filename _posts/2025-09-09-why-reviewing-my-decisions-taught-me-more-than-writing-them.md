@@ -7,7 +7,7 @@ preview_image: images/farnam-street-decision-journal.png
 ---
 
 {: .center }
-![](/images/farnam-street-decision-journal.png)
+![Top of the Farnam Street decision journal form, with fields for decision number, date, time and decision, and checkboxes for mental and physical state such as energized, focused, tired and anxious](/images/farnam-street-decision-journal.png)
 *The original [decision journal template](https://fs.blog/decision-journal/) from Farnam Street.*
 
 In 2016, while I was reading everything I could to improve my skills and keep my company afloat, I stumbled upon [Peter Drucker’s book Managing Oneself](https://www.goodreads.com/book/show/2477223.Managing_Oneself).

@@ -7,7 +7,7 @@ preview_image: images/transparency-a-powerful-force-feared-by-organization.jpg
 ---
 
 {: .center }
-![](/images/transparency-a-powerful-force-feared-by-organization.jpg)
+![Underwater view of an outstretched arm reaching toward the light at the water's surface](/images/transparency-a-powerful-force-feared-by-organization.jpg)
 *Photo by [Cristian Palmer](https://unsplash.com/photos/_30wq9w8zBE?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on Unsplash*
 
 ## A short story about the atomic bomb
