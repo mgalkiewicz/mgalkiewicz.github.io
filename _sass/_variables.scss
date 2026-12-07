@@ -52,9 +52,9 @@ $darken-2: rgba(#000,.125) !default;
 $darken-3: rgba(#000,.25) !default;
 $darken-4: rgba(#000,.5) !default;
 
-// Links
-$link-color: $blue;
-$link-hover-color: darken($blue, 40%);
+// Accent (exposed as --color-accent in _colors.scss; use that in rules)
+$accent-color: $blue !default;
+$accent-hover-color: darken($accent-color, 40%) !default;
 
 // Breakpoints
 $breakpoint-md: '(min-width: 52em)';
