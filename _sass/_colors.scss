@@ -14,10 +14,17 @@
   --color-nav: #666;
   --color-nav-hover: #444;
 
-  --color-link: #{$link-color};
-  --color-link-underline: #{rgba($link-color, .8)};
-  --color-link-hover: #{$link-hover-color};
-  --color-link-hover-underline: #{rgba($link-hover-color, .8)};
+  // Accent: the site's one brand color. Links, focus rings, buttons and
+  // other highlights read from it; change it here (and in the dark palette).
+  --color-accent: #{$accent-color};
+  --color-accent-hover: #{$accent-hover-color};
+  --color-accent-soft: #{rgba($accent-color, .5)};  // focus glows
+  --color-on-accent: #fff;              // text on an accent background
+
+  --color-link: var(--color-accent);
+  --color-link-underline: #{rgba($accent-color, .8)};
+  --color-link-hover: var(--color-accent-hover);
+  --color-link-hover-underline: #{rgba($accent-hover-color, .8)};
 
   --color-border: #f3f3f3;              // post separators, footer, pagination
   --color-rule: #{$border-color};       // <hr>, form fields
@@ -27,7 +34,6 @@
   --color-surface: #fafafa;             // footer, pagination, code blocks
   --color-surface-hover: #fff;
   --color-surface-active: #f7f7f7;
-  --color-pagination-hover: #477dca;
   --color-inline-code-bg: #{$lighter-gray};
   --color-field-bg: #fff;
 
@@ -64,9 +70,12 @@
   --color-nav: #bdb8b0;
   --color-nav-hover: #f0ece6;
 
-  --color-link: #6cb2f5;
+  --color-accent: #6cb2f5;
+  --color-accent-hover: #a9d2fb;
+  --color-accent-soft: rgba(108, 178, 245, .5);
+  --color-on-accent: #1c1b1a;           // light accent needs dark text
+
   --color-link-underline: rgba(108, 178, 245, .8);
-  --color-link-hover: #a9d2fb;
   --color-link-hover-underline: rgba(169, 210, 251, .8);
 
   --color-border: #3a3734;
@@ -77,7 +86,6 @@
   --color-surface: #252321;
   --color-surface-hover: #2e2c29;
   --color-surface-active: #252321;
-  --color-pagination-hover: #a9d2fb;
   --color-inline-code-bg: #252321;
   --color-field-bg: #252321;
 

@@ -50,3 +50,8 @@
 .post-summary {
   color: var(--color-summary);
 }
+
+// Bullets and numbers in post and page bodies pick up the accent.
+.post-content li::marker {
+  color: var(--color-accent);
+}
